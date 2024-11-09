@@ -1,8 +1,8 @@
 import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:project_template/data/exception/custome_exception.dart';
-import 'typedefs.dart';
-import 'extensions.dart';
+import 'package:project_template/data/base_service/utils/typedefs.dart';
+import 'package:project_template/data/base_service/utils/extensions.dart';
 
 abstract class ErrorHandler {
 

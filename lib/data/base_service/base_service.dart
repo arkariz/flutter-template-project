@@ -7,10 +7,10 @@ import 'package:project_template/data/base_service/interceptors/request_intercep
 import 'package:project_template/data/base_service/utils/constants.dart';
 import 'package:project_template/data/base_service/utils/extensions.dart';
 
-import 'data_class/requests/base_request.dart';
-import 'utils/enums.dart';
-import 'utils/error_handler.dart';
-import 'utils/typedefs.dart';
+import 'package:project_template/data/base_service/data_class/requests/base_request.dart';
+import 'package:project_template/data/base_service/utils/enums.dart';
+import 'package:project_template/data/base_service/utils/error_handler.dart';
+import 'package:project_template/data/base_service/utils/typedefs.dart';
 
 class BaseService {
   Dio? _dio;
