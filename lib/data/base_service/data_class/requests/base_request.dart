@@ -6,8 +6,8 @@ import 'package:dio/dio.dart';
 import 'package:http_parser/http_parser.dart';
 import 'package:mime/mime.dart';
 
-import '../../utils/enums.dart';
-import '../../utils/typedefs.dart';
+import 'package:project_template/data/base_service/utils/enums.dart';
+import 'package:project_template/data/base_service/utils/typedefs.dart';
 part 'post_request.dart';
 part 'get_request.dart';
 part 'put_request.dart';

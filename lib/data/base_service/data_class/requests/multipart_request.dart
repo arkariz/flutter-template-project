@@ -33,7 +33,7 @@ Future<dynamic> MultipartRequest(
       MultipartFile.fromFileSync(
         filePath,
         filename: fileName,
-        contentType: MediaType('$mime', '$fileExtention'),
+        contentType: MediaType('$mime', fileExtention),
       ),
     ));
   }

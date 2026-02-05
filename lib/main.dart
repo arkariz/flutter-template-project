@@ -10,6 +10,7 @@ import 'package:project_template/presentation/core/config/dart_define_config.dar
 import 'package:project_template/presentation/core/generated/i18n/translations.g.dart';
 import 'package:project_template/presentation/core/routes/app_pages.dart';
 import 'package:project_template/presentation/core/routes/app_routes.dart';
+import 'package:project_template/presentation/core/theme/app_theme.dart';
 import 'package:project_template/presentation/core/widgets/fl_responsive/fl_responsive.dart';
 import 'package:project_template/presentation/flavor/flavor.dart';
 
@@ -50,10 +51,9 @@ class MyApp extends StatelessWidget {
       locale: TranslationProvider.of(context).flutterLocale,
       supportedLocales: AppLocaleUtils.supportedLocales,
       localizationsDelegates: GlobalMaterialLocalizations.delegates,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-        useMaterial3: true,
-      ),
+      theme: AppTheme.lightTheme,
+      darkTheme: AppTheme.darkTheme,
+      themeMode: ThemeMode.light,
       navigatorObservers: [
         DioRequestInspector.navigatorObserver,
       ],
